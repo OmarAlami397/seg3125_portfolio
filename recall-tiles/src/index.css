@@ -1,0 +1,139 @@
+@import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;500;600;700;800&display=swap");
+
+@import "tailwindcss";
+
+:root {
+  font-family: "Nunito", Arial, sans-serif;
+  
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-width: 320px;
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+}
+
+h1,
+h2,
+h3,
+legend,
+button {
+  font-family: "Fredoka", Arial, sans-serif;
+}
+
+button {
+  letter-spacing: 0.01em;
+}
+
+.recall-title {
+  display: inline-block;
+  letter-spacing: 0.025em;
+  transform: rotate(-1deg);
+  transition:
+    transform 0.25s ease,
+    text-shadow 0.25s ease;
+}
+
+.recall-title-dark {
+  color: #e0e0e0;
+  text-shadow:
+    2px 2px 0 rgba(138, 43, 226, 0.85),
+    4px 4px 0 rgba(138, 43, 226, 0.25);
+}
+
+.recall-title-light {
+  color: #0f172a;
+  text-shadow:
+    2px 2px 0 rgba(37, 99, 235, 0.75),
+    4px 4px 0 rgba(37, 99, 235, 0.2);
+}
+
+.recall-title:hover {
+  transform: rotate(0deg) scale(1.03);
+}
+
+.recall-title-dark:hover {
+  text-shadow:
+    3px 3px 0 rgba(138, 43, 226, 0.9),
+    6px 6px 0 rgba(138, 43, 226, 0.25);
+}
+
+.recall-title-light:hover {
+  text-shadow:
+    3px 3px 0 rgba(37, 99, 235, 0.85),
+    6px 6px 0 rgba(37, 99, 235, 0.2);
+}
+
+button:not(:disabled) {
+  transition:
+    transform 0.2s ease,
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+button:hover:not(:disabled) {
+  transform: translateY(-2px);
+}
+
+button:active:not(:disabled) {
+  transform: translateY(0) scale(0.98);
+}
+
+button[aria-pressed="true"] {
+  transform: translateY(-2px);
+}
+
+@keyframes tile-shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+
+  25% {
+    transform: translateX(-6px);
+  }
+
+  50% {
+    transform: translateX(6px);
+  }
+
+  75% {
+    transform: translateX(-3px);
+  }
+}
+
+.tile-shake {
+  animation: tile-shake 280ms ease-in-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .recall-title,
+  .recall-title:hover {
+    transform: none;
+  }
+
+  button:hover:not(:disabled),
+  button:active:not(:disabled),
+  button[aria-pressed="true"] {
+    transform: none;
+  }
+}
