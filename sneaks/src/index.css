@@ -1,0 +1,55 @@
+@import url("https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800;900&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", Arial, sans-serif;
+}
+
+:root {
+  font-family: "Nunito", Arial, sans-serif;
+  color: #241335;
+  background: #faf7ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(circle at top left, rgba(216, 180, 254, 0.22), transparent 28rem),
+    #faf7ff;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  transition: 160ms ease;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid rgba(147, 51, 234, 0.35);
+  outline-offset: 2px;
+}
+
+input[type="range"] {
+  accent-color: #7e22ce;
+}
+
+::selection {
+  color: white;
+  background: #7e22ce;
+}
