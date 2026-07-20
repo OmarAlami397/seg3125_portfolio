@@ -137,7 +137,7 @@ function App() {
                   className="w-full md:w-5/12 shrink-0 block rounded-lg overflow-hidden border border-gray-800 hover:border-[#BB86FC] transition-colors group relative bg-gray-900"
                 >
                   <img
-                    src="/bike_repair.jpg"
+                    src="/bike_repair.png"
                     alt="Service Site Prototype"
                     className="w-full h-48 md:h-40 object-cover opacity-50 group-hover:opacity-100 transition-all duration-500"
                   />
@@ -211,7 +211,7 @@ function App() {
                   className="w-full md:w-5/12 shrink-0 block rounded-lg overflow-hidden border border-gray-800 hover:border-[#BB86FC] transition-colors group relative bg-gray-900"
                 >
                   <img
-                    src="/ecommerce.jpg"
+                    src="/ecommerce.png"
                     alt="E-Commerce Prototype"
                     className="w-full h-48 md:h-40 object-cover opacity-50 group-hover:opacity-100 transition-all duration-500"
                   />
@@ -244,7 +244,7 @@ function App() {
                 </div>
 
                 <a
-                  href="#"
+                  href="canada-aero-stats.netlify.app/"
                   className="w-full md:w-5/12 shrink-0 block rounded-lg overflow-hidden border border-gray-800 hover:border-[#BB86FC] transition-colors group relative bg-gray-900"
                 >
                   <img
